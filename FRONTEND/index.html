@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BhashaCheck</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>BhashaCheck</h1>
+    <p>Multilingual AI Reliability Evaluation System</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <label for="question">Question</label>
+      <textarea id="question" placeholder="When did India become independent?"></textarea>
+
+      <label for="reference">Correct (reference) answer - optional</label>
+      <textarea id="reference" placeholder="India became independent in 1947."></textarea>
+
+      <h2>AI answers (fill at least one)</h2>
+      <div id="answers"></div>
+
+      <button id="evaluate">Evaluate</button>
+      <p id="status"></p>
+    </section>
+
+    <section id="results"></section>
+
+    <section class="card">
+      <h2>Recent evaluations</h2>
+      <ul id="history"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

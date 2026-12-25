@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", sans-serif; background: #f3f4f8; color: #1f2330; }
+header { background: #3b3a8f; color: white; text-align: center; padding: 24px; }
+header h1 { margin: 0; }
+main { max-width: 800px; margin: auto; padding: 16px; }
+.card { background: white; border-radius: 12px; padding: 20px; margin-bottom: 16px; box-shadow: 0 2px 8px #0001; }
+label { display: block; font-weight: 600; margin-top: 12px; }
+textarea { width: 100%; min-height: 60px; padding: 10px; margin-top: 4px; border: 1px solid #ccd; border-radius: 8px; font: inherit; }
+button { margin-top: 16px; width: 100%; padding: 12px; background: #3b3a8f; color: white; border: 0; border-radius: 8px; font-size: 16px; cursor: pointer; }
+button:disabled { opacity: 0.6; }
+.Reliable { color: #12803c; }
+.Needs { color: #b26a00; }
+.Unreliable { color: #c22a2a; }
+progress { width: 100%; }
